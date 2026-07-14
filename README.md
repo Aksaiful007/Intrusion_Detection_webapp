@@ -1,7 +1,10 @@
 # Network Intrusion Detection Web App
 
 A Streamlit demonstration for the CIC-IDS2017 binary intrusion-detection model developed in `final-ids-30ksample-cic2017.ipynb`.
+# The app is deployed here....
+https://intrusiondetectionwebapp.streamlit.app/
 
+You can check this intrusion detection webapp...
 ## What it does
 
 - Classifies CICFlowMeter-style network-flow rows as **Benign** or **Attack**.
